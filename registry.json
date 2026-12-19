@@ -1,0 +1,32 @@
+{
+    "name":  "boodoo-starter-expo",
+    "version":  "1.0.0",
+    "description":  "Expo React Native starter template using Boodoo Framework mobile design tokens.",
+    "layer":  "multi-page-template",
+    "stacks":  [
+                   "react-native"
+               ],
+    "repository":  "https://github.com/prashmaybe/boodoo-starter-expo",
+    "boodooVersion":  "\u003e=1.0.0",
+    "license":  "MIT",
+    "keywords":  [
+                     "starter",
+                     "expo",
+                     "react-native",
+                     "mobile"
+                 ],
+    "dependencies":  {
+
+                     },
+    "files":  [
+                  {
+                      "path":  "package.json",
+                      "stack":  "react-native"
+                  }
+              ],
+    "author":  {
+                   "name":  "Boodoo Framework",
+                   "github":  "prashmaybe",
+                   "url":  "https://github.com/prashmaybe"
+               }
+}
