@@ -10,7 +10,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "boodoo": "^1.4.3",
+    "boodoo": "^1.4.4",
     "expo": "~52.0.0",
     "react": "18.3.1",
     "react-native": "0.76.0"
